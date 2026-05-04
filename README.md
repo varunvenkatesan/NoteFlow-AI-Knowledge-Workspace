@@ -10,8 +10,8 @@ A lightweight web-based application that allows users to upload and interact wit
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/notebooklm-clone.git
-cd notebooklm-clone
+git clone https://github.com/your-username/noteflow.git
+cd noteflow
 ```
 
 ---
@@ -21,8 +21,10 @@ cd notebooklm-clone
 ```bash
 cd frontend
 npm install
-npm run dev
+npm start
 ```
+
+> **Note:** Use `npm start`, not `npm run dev`. This project uses Create React App.
 
 ---
 
@@ -37,25 +39,60 @@ venv\Scripts\activate
 source venv/bin/activate
 
 pip install -r requirements.txt
-uvicorn main:app --reload --port 8000
 ```
 
 ---
 
-### 4. Start TinyLLaMA (via Ollama)
+### 4. Choose Your LLM
 
-Install Ollama from: https://ollama.com
+#### Option A: Google Gemini API (Recommended) ⭐
+**Fastest & Easiest Setup**
 
-Then run:
+1. Get free API key: https://makersuite.google.com/app/apikey
+2. Edit `backend/.env`:
+   ```
+   GEMINI_API_KEY=your_key_here
+   ```
+3. Start backend:
+   ```
+   uvicorn main:app --reload --port 8000
+   ```
 
+**Pros:** Fast responses, no installation, free tier, better quality
+
+---
+
+#### Option B: Local Ollama
+**Privacy-First, Self-Hosted**
+
+1. Download: https://ollama.com
+2. Install Ollama and run:
+   ```bash
+   ollama pull tinyllama
+   ollama run tinyllama
+   ```
+3. Backend will auto-connect (no .env needed)
+
+**Pros:** Works offline, completely private, free
+
+---
+
+> **Recommended:** Use Gemini API for fastest & easiest setup! See [GEMINI_SETUP.md](./GEMINI_SETUP.md) for detailed instructions.
+
+---
+
+## � Quick Setup (Development)
+
+For a complete step-by-step guide with troubleshooting, see [SETUP_GUIDE.md](./SETUP_GUIDE.md)
+
+**Verify your setup:**
 ```bash
-ollama pull tinyllama
-ollama run tinyllama
+python quickcheck.py
 ```
 
 ---
 
-## 🌐 Deployment on Render
+## �🌐 Deployment on Render
 
 - **Frontend**: Deploy the static build from `frontend/dist`
 - **Backend**: Deploy FastAPI server from the `backend` folder
@@ -66,7 +103,7 @@ ollama run tinyllama
 ## 📁 Folder Structure
 
 ```
-notebooklm-clone/
+noteflow/
 ├── backend/
 │   └── main.py
 ├── frontend/
@@ -100,6 +137,6 @@ git init
 git add .
 git commit -m "Initial commit with frontend, backend, and README"
 git branch -M main
-git remote add origin https://github.com/your-username/notebooklm-clone.git
+git remote add origin https://github.com/your-username/noteflow.git
 git push -u origin main
 ```
