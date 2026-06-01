@@ -6,6 +6,17 @@ NoteFlow AI Knowledge Workspace is an AI-powered document intelligence platform 
 
 This project helps users turn scattered study, research, and reference material into an organized AI workspace. Users can upload PDF documents, fetch content from web URLs, generate notes, and ask contextual questions based on their saved sources.
 
+## Screenshots
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7119cb04-b228-48b8-bb3c-40bb9a2b491c" alt="NoteFlow AI landing page" width="900" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dbe84749-4e10-44b2-b6f2-03e054ad1ce1" alt="NoteFlow AI workspace dashboard" width="900" />
+</p>
+
+
 ## Key Features
 
 - PDF upload and document processing
@@ -108,15 +119,6 @@ These migrations create the tables and fields required for documents, notes, pro
 4. Upload a PDF or fetch content from a web URL.
 5. Generate notes and ask questions based on your saved sources.
 
-## Screenshots
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/7119cb04-b228-48b8-bb3c-40bb9a2b491c" alt="NoteFlow AI landing page" width="900" />
-</p>
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/dbe84749-4e10-44b2-b6f2-03e054ad1ce1" alt="NoteFlow AI workspace dashboard" width="900" />
-</p>
 
 ## Repository
 
